@@ -38,7 +38,7 @@ int lerDocumentos() {
             return 1;
         }
 
-        while (fscanf(arquivo, "%99s", palavra) == 1) {
+        while (fscanf(arquivo, "%s", palavra) == 1) {
             normalizarCaracteres(palavra);
 
             if (palavra[0] != '\0') { //palavra lida

@@ -2,4 +2,15 @@
  * autores: Luiz Gustavo e Jorge Luís
  * descricao: define a estrutura da arvore e os prototipos das operacoes de vocabulario e autocomplete*/
 
- 
+typedef struct NoABB {
+    int idDocumento;
+    struct NoABB *esq;
+    struct NoABB *dir;
+} NoABB;
+
+typedef struct NoTrie {
+    struct NoTrie *filhos[26];
+    int ehFimDePalavra;
+    // Na Semana 2, você adicionará aqui o ponteiro para a raiz da ABB:
+    // struct NoABB *docs;
+} NoTrie; 
