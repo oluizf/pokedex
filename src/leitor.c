@@ -1,0 +1,54 @@
+/* arquivo: leitor.c
+ * autores: Luiz Gustavo e Jorge Luís
+ * descricao: implementa as operacoes de leitura do arquivo de dados */
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+//#include "leitor.h"
+#include <ctype.h> //faz conversao de caracteres
+
+void normalizarCaracteres(char *palavra) {
+
+    int j=0;
+    for(int i=0; palavra[i] != '\0'; i++) {
+
+        unsigned char c = (unsigned char)palavra[i];
+
+        //verifica a tabela ASCII e converte para minusculo 
+        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) { 
+            palavra[j++] = tolower(c);
+        }
+    }
+    palavra[j] = '\0';
+}
+
+int lerDocumentos() {
+    
+    char caminho[100];
+    char palavra[100];
+    
+    int i;
+    for(i=1; i <= 100; i++) {
+        snprintf(caminho, sizeof(caminho), "dataset/doc%03d.txt", i);
+        FILE *arquivo = fopen(caminho, "r");
+
+        if( arquivo == NULL) {
+            printf("Erro ao abrir o arquivo.\n");
+            return 1;
+        }
+
+        while (fscanf(arquivo, "%99s", palavra) == 1) {
+            normalizarCaracteres(palavra);
+
+            if (palavra[0] != '\0') { //palavra lida
+                //printf("%s\n", palavra);
+            }
+        }
+
+        fclose(arquivo);
+    }
+    printf("Todos os 100 arquivos foram lidos com sucesso!\n");
+    return 0;
+}
+

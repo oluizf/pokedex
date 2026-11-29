@@ -3,7 +3,8 @@
 
 int main() {
 
-    menu_inicial();
+    //menu_inicial();
+    lerDocumentos();
 
     return 0;
 
