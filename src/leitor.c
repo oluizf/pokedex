@@ -7,6 +7,8 @@
 #include <string.h>
 //#include "leitor.h"
 #include <ctype.h> //faz conversao de caracteres
+#include "../include/trie.h"
+#include "../include/lib.h"
 
 void normalizarCaracteres(char *palavra) {
 
@@ -23,7 +25,7 @@ void normalizarCaracteres(char *palavra) {
     palavra[j] = '\0';
 }
 
-int lerDocumentos() {
+int lerDocumentos(NoTrie *raiz) {
     
     char caminho[100];
     char palavra[100];
@@ -40,9 +42,11 @@ int lerDocumentos() {
 
         while (fscanf(arquivo, "%s", palavra) == 1) {
             normalizarCaracteres(palavra);
-
+ 
             if (palavra[0] != '\0') { //palavra lida
                 //printf("%s\n", palavra);
+
+                inserirPalavra(raiz, palavra); 
             }
         }
 

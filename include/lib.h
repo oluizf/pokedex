@@ -1,6 +1,8 @@
 /* arquivo: lib.h 
  * descricao: prototipo das funcoes*/
 
+#include "trie.h"
+
 void menu_inicial();
-int lerDocumentos();
+int lerDocumentos(NoTrie *raiz);
 

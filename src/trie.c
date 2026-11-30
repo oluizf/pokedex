@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <stblib.h>
+#include <stdlib.h>
 #include "../include/trie.h"
 
 NoTrie* criarNoTrie() 
@@ -40,4 +40,25 @@ void inserirPalavra(NoTrie* raiz, const char* palavra)
 
     atual->ehFimDePalavra = 1;
 
+}
+
+NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo) 
+{
+    if (raiz == NULL || prefixo == NULL) {
+        return NULL;
+    }
+
+    NoTrie* atual = raiz;
+
+    for (int i = 0; prefixo[i] != '\0'; i++) {
+        int indice = prefixo[i] - 'a';
+
+        if (indice < 0 || indice >= 26 || atual->filhos[indice] == NULL) {
+            return NULL;
+        }
+
+        atual = atual->filhos[indice];
+    }
+
+    return atual;
 }
