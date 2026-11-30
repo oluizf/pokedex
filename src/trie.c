@@ -71,3 +71,34 @@ NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo)
     //retorna o valor de atual, que representa o nó final do prefixo buscado, ou NULL caso não exista
     return atual; 
 }
+
+void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contador) {
+
+    //se o no for nulo ou o contador atingiu o limite de 10 ele para
+    if( noPrefixo == NULL || *contador >= 10) {
+        return;
+    }
+
+    if(noPrefixo->ehFimDePalavra) {
+        buffer[nivel] = '\0';
+        printf("%s \n", buffer); //a palavra inteira
+        (*contador)++; //incremento do total de palavras imprimidas
+
+        //para o programa se o numero de palavras imprimidas passar de 10
+        if(*contador >= 10) {
+            return;
+        }
+    }
+
+    for(int i=0; i < 26; i++) {
+        if(noPrefixo->filhos[i] != NULL) {
+            buffer[nivel] = 'a' + i; //adiciona a letra no nivel atual, exemplo nivel 4 [0, 1, 2, 3, ... ] entra o i 
+            // [c, h, a, r,]
+            sugerirAutocomplete(noPrefixo->filhos[i], buffer, nivel + 1, contador);
+        }
+
+        if(*contador >= 10) {
+            return;
+        }
+    }
+}

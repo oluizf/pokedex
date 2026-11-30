@@ -8,7 +8,7 @@
 //#include "leitor.h"
 #include <ctype.h> //faz conversao de caracteres
 #include "../include/trie.h"
-#include "../include/lib.h"
+// #include "../include/lib.h"
 
 void normalizarCaracteres(char *palavra) {
 
