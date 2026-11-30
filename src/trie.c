@@ -1,3 +1,7 @@
+/* arquivo: trie.c
+ * autores: Luiz Gustavo e Jorge Luís
+ * descricao: implementa as operacoes da arvore trie */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "../include/trie.h"
@@ -51,8 +55,12 @@ NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo)
     NoTrie* atual = raiz;
 
     for (int i = 0; prefixo[i] != '\0'; i++) {
+        
+        // 'a' tem valor ASCII 97, 'b' 98, supondo que o prefixo
+        // seja b, indice = 98 - 97 = 1, logo atual = atual->filhos[1]
         int indice = prefixo[i] - 'a';
 
+        //checagem de seguranca, pra evitar segmentation fault, caso o prefixo tenha caracteres invalidos
         if (indice < 0 || indice >= 26 || atual->filhos[indice] == NULL) {
             return NULL;
         }
@@ -60,5 +68,6 @@ NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo)
         atual = atual->filhos[indice];
     }
 
-    return atual;
+    //retorna o valor de atual, que representa o nó final do prefixo buscado, ou NULL caso não exista
+    return atual; 
 }
