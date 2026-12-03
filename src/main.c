@@ -10,5 +10,6 @@ int main() {
     }
 
     menu_inicial();
+    executar_comandos(raiz);
     return 0;
 }

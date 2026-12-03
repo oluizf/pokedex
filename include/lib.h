@@ -5,4 +5,6 @@
 
 void menu_inicial();
 int lerDocumentos(NoTrie *raiz);
+void normalizarCaracteres(char *palavra);
+void executar_comandos(NoTrie *raiz);
 

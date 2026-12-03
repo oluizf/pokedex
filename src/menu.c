@@ -1,6 +1,8 @@
 /* arquivo: menu.c*/
 
 #include <stdio.h>
+#include <string.h>
+#include "../include/lib.h"
 
 void menu_inicial() {
     
@@ -15,4 +17,38 @@ void menu_inicial() {
     printf("  benchmark <p1> <p2>   - Compara Trie+ABB vs Busca Linear\n");
     printf("  sair                  - Encerra o programa\n");
     printf("------------------------------------------------------------\n");
+}
+
+void executar_comandos(NoTrie *raiz) {
+    char comando[100]; //exemplo "prefixo"
+    char texto[100]; // exemplo "pika" 
+
+    while (1) { //deixa o programa em loop ate o usuario digitar "sair"
+        printf("\n> ");
+        if (scanf("%99s", comando) != 1 || strcmp(comando, "sair") == 0) { //verifica se o usuario digitou "sair" ou se houve erro na leitura
+            break;
+        }
+
+        //compara o comando digitado, exemplo: (prefixo == prefixo)
+        if (strcmp(comando, "prefixo") == 0) { 
+            if (scanf("%99s", texto) != 1) { //le o texto digitado exemplo: pika
+                break;
+            }
+            normalizarCaracteres(texto); //normaliza o texto digitado, exemplo; pokémon -> pokemon
+
+            NoTrie *no = buscarPrefixo(raiz, texto);
+            if (texto[0] == '\0' || no == NULL) { //verifica o valor retornado se for NULL
+                printf("Nenhuma sugestao.\n");    // não tem sugestão para o prefixo digitado
+                continue;   //faz a raiz não ser usada evitando que retorne valores da raiz exemplo: 'a' 
+            }
+
+            char buffer[100];
+            strcpy(buffer, texto); //passa o texto pro buffer, exemplo: pika -> buffer = pika
+            // tipo: buffer = texto soq é um vetor ent n pode
+            int contador = 0;
+            sugerirAutocomplete(no, buffer, strlen(texto), &contador);
+        } else {
+            printf("Comando desconhecido.\n");
+        }
+    }
 }

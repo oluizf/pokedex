@@ -28,7 +28,7 @@ void normalizarCaracteres(char *palavra) {
 int lerDocumentos(NoTrie *raiz) {
     
     char caminho[100];
-    char palavra[100];
+    char palavra[200];
     
     int i;
     for(i=1; i <= 100; i++) {
