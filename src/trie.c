@@ -12,6 +12,7 @@ NoTrie* criarNoTrie()
 
     if (novoNo != NULL) {
 	novoNo->ehFimDePalavra = 0;
+    novoNo->docs = NULL;
 
 	for (int i = 0; i < 26; i++) {
 	    //todos os filhos de 0 a 25 (alfabeto) comecarem em NULL
