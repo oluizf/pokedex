@@ -16,6 +16,7 @@ typedef struct NoTrie {
 } NoTrie; 
 
 NoTrie* criarNoTrie();
-void inserirPalavra(NoTrie* raiz, const char* palavra);
+//void inserirPalavra(NoTrie* raiz, const char* palavra);
+int inserirPalavra(NoTrie* raiz, const char* palavra);
 NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo);
 void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contador);

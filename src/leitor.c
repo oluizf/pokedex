@@ -29,6 +29,7 @@ int lerDocumentos(NoTrie *raiz) {
     
     char caminho[100];
     char palavra[200];
+    int total = 0; //de palavras unicas lidas
     
     int i;
     for(i=1; i <= 100; i++) {
@@ -46,13 +47,15 @@ int lerDocumentos(NoTrie *raiz) {
             if (palavra[0] != '\0') { //palavra lida
                 //printf("%s\n", palavra);
 
-                inserirPalavra(raiz, palavra); 
+                //inserirPalavra(raiz, palavra);
+                total = total + inserirPalavra(raiz, palavra); 
             }
         }
 
         fclose(arquivo);
     }
     printf("Todos os 100 arquivos foram lidos com sucesso!\n");
+    printf("Total de palavras unicas: %d\n", total);
     return 0;
 }
 

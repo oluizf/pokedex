@@ -16,16 +16,17 @@ NoTrie* criarNoTrie()
 	for (int i = 0; i < 26; i++) {
 	    //todos os filhos de 0 a 25 (alfabeto) comecarem em NULL
 	    novoNo->filhos[i] = NULL;
-	}
+	    }
     }
 
     return novoNo;
 }
 
-void inserirPalavra(NoTrie* raiz, const char* palavra) 
+int
+inserirPalavra(NoTrie* raiz, const char* palavra) 
 {
     if (raiz == NULL) {
-	return;
+	return 0;
     }
 
     NoTrie* atual = raiz;
@@ -42,8 +43,13 @@ void inserirPalavra(NoTrie* raiz, const char* palavra)
 	atual = atual->filhos[indice];
     }
 
-    atual->ehFimDePalavra = 1;
+    //atual->ehFimDePalavra = 1;
 
+    if (atual->ehFimDePalavra == 0) {
+        atual->ehFimDePalavra = 1;
+        return 1;                      
+    }
+    return 0;                          
 }
 
 NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo) 
