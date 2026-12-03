@@ -47,7 +47,51 @@ void executar_comandos(NoTrie *raiz) {
             // tipo: buffer = texto soq é um vetor ent n pode
             int contador = 0;
             sugerirAutocomplete(no, buffer, strlen(texto), &contador);
-        } else {
+        } 
+        
+        else if (strcmp(comando, "buscar") == 0) {
+            
+            if (scanf("%99s", texto) != 1) break;
+            normalizarCaracteres(texto);
+
+            NoTrie *no = buscarPrefixo(raiz, texto); 
+            if (no == NULL || !no->ehFimDePalavra) {
+                printf("Palavra nao encontrada.\n");
+            } 
+            
+            else {
+                if (no->docs == NULL) {
+                    printf("Nenhum documento associado a esta palavra.\n");
+                } 
+                else {
+                    imprimirDocumentos(no->docs);
+                }
+            }
+
+        } 
+        
+        else if (strcmp(comando, "raiox") == 0) {
+            
+            if (scanf("%99s", texto) != 1) break;
+            normalizarCaracteres(texto);
+
+            NoTrie *no = buscarPrefixo(raiz, texto);
+            
+            if (no == NULL || !no->ehFimDePalavra) {
+                printf("Palavra nao encontrada.\n");
+            } 
+            
+            else {
+                int totalDocs = contarNos(no->docs);
+                int altura = alturaABB(no->docs);
+
+                printf("--- Raio-X do termo [%s] ---\n", texto);
+                printf("Total de documentos (N): %d\n", totalDocs);
+                printf("Altura da ABB: %d\n", altura);
+            }
+        } 
+
+        else {
             printf("Comando desconhecido.\n");
         }
     }

@@ -23,8 +23,7 @@ NoTrie* criarNoTrie()
     return novoNo;
 }
 
-int
-inserirPalavra(NoTrie* raiz, const char* palavra) 
+int inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id)
 {
     if (raiz == NULL) {
 	return 0;
@@ -43,6 +42,8 @@ inserirPalavra(NoTrie* raiz, const char* palavra)
 	//a letra inserida representa o novo atual
 	atual = atual->filhos[indice];
     }
+
+    atual->docs = inserirDocumento(atual->docs, doc_id);
 
     //atual->ehFimDePalavra = 1;
 
