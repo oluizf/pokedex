@@ -116,6 +116,21 @@ void executar_comandos(NoTrie *raiz) {
             }
         }
 
+        else if (strcmp(comando, "benchmark") == 0) {
+        
+            char p1[100], p2[100];
+            
+            if (scanf("%99s %99s", p1, p2) != 2) {
+
+                printf("Uso correto: benchmark <palavra1> <palavra2>\n");
+                continue;
+            }
+            
+            normalizarCaracteres(p1);
+            normalizarCaracteres(p2);
+            benchmarkBuscaLinear(raiz, p1, p2);
+        }
+        
         else {
             printf("Comando desconhecido.\n");
         }
