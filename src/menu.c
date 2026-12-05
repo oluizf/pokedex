@@ -91,6 +91,31 @@ void executar_comandos(NoTrie *raiz) {
             }
         } 
 
+        else if (strcmp(comando, "and") == 0) {
+            char palavra1[100], palavra2[100];
+            
+            if (scanf("%99s %99s", palavra1, palavra2) != 2) {
+                printf("Uso correto: and <palavra1> <palavra2>\n");
+                continue;
+            }
+        
+            normalizarCaracteres(palavra1);
+            normalizarCaracteres(palavra2);
+        
+            NoTrie *no1 = buscarPrefixo(raiz, palavra1);
+            NoTrie *no2 = buscarPrefixo(raiz, palavra2);
+        
+            if (no1 == NULL || !no1->ehFimDePalavra || no2 == NULL || !no2->ehFimDePalavra) {
+            
+                printf("Uma ou ambas as palavras nao foram encontradas.\n");
+            } 
+            
+            else {
+            
+                buscarAND(no1->docs, no2->docs);
+            }
+        }
+
         else {
             printf("Comando desconhecido.\n");
         }
