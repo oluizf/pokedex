@@ -1,6 +1,5 @@
-Pokedex number 21
-Name Spearow
-Type normal flying
-Weaknesses fighting
-Description Eats bugs in grassy areas. It has to flap its short wings at high speed to stay airborne. 
-
+Pokedex number: 21
+Name: Spearow
+Type: normal, flying
+Weaknesses: electric, fighting, ice, rock
+Description: Eats bugs in grassy areas. It has to flap its short wings at high speed to stay airborne.

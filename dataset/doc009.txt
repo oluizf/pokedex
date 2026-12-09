@@ -1,6 +1,5 @@
-Pokedex number 9
-Name Blastoise
-Type water
-Weaknesses grass electric
-Description A brutal POKEMON with pressurized water jets on its shell. They are used for high speed tackles. 
-
+Pokedex number: 9
+Name: Blastoise
+Type: water
+Weaknesses: electric, grass
+Description: A brutal POKEMON with pressurized water jets on its shell. They are used for high speed tackles.

@@ -1,6 +1,5 @@
-Pokedex number 48
-Name Venonat
-Type bug poison
-Weaknesses flying rock fire
-Description Lives in the shadows of tall trees where it eats insects. It is attracted by light at night. 
-
+Pokedex number: 48
+Name: Venonat
+Type: bug, poison
+Weaknesses: fire, flying, ground, psychic, rock
+Description: Lives in the shadows of tall trees where it eats insects. It is attracted by light at night.

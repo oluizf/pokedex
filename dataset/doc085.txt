@@ -1,6 +1,5 @@
-Pokedex number 85
-Name Dodrio
-Type normal flying
-Weaknesses fighting
-Description Uses its three brains to execute complex plans. While two heads sleep, one head stays awake. 
-
+Pokedex number: 85
+Name: Dodrio
+Type: normal, flying
+Weaknesses: electric, fighting, ice, rock
+Description: Uses its three brains to execute complex plans. While two heads sleep, one head stays awake.

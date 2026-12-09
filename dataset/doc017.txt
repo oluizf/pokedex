@@ -1,6 +1,5 @@
-Pokedex number 17
-Name Pidgeotto
-Type normal flying
-Weaknesses fighting
-Description Very protective of its sprawling territorial area, this POKEMON will fiercely peck at any intruder. 
-
+Pokedex number: 17
+Name: Pidgeotto
+Type: normal, flying
+Weaknesses: electric, fighting, ice, rock
+Description: Very protective of its sprawling territorial area, this POKEMON will fiercely peck at any intruder.

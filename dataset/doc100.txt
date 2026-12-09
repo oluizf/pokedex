@@ -1,6 +1,5 @@
-Pokedex number 100
-Name Voltorb
-Type electric
-Weaknesses ground
-Description Usually found in power plants. Easily mistaken for a POKE BALL, they have zapped many people. 
-
+Pokedex number: 100
+Name: Voltorb
+Type: electric
+Weaknesses: ground
+Description: Usually found in power plants. Easily mistaken for a POKé BALL, they have zapped many people.

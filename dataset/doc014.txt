@@ -1,6 +1,5 @@
-Pokedex number 14
-Name Kakuna
-Type bug poison
-Weaknesses flying rock fire
-Description Almost incapable of moving, this POKEMON can only harden its shell to protect itself from predators. 
-
+Pokedex number: 14
+Name: Kakuna
+Type: bug, poison
+Weaknesses: fire, flying, ground, psychic, rock
+Description: Almost incapable of moving, this POKEMON can only harden its shell to protect itself from predators.

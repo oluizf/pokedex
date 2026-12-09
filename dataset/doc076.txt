@@ -1,6 +1,5 @@
-Pokedex number 76
-Name Golem
-Type rock ground
-Weaknesses fighting ground steel water grass
-Description Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage. 
-
+Pokedex number: 76
+Name: Golem
+Type: rock, ground
+Weaknesses: fighting, grass, ground, ice, steel, water
+Description: Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.

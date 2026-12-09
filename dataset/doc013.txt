@@ -1,6 +1,5 @@
-Pokedex number 13
-Name Weedle
-Type bug poison
-Weaknesses flying rock fire
-Description Often found in forests, eating leaves. It has a sharp venomous stinger on its head. 
-
+Pokedex number: 13
+Name: Weedle
+Type: bug, poison
+Weaknesses: fire, flying, ground, psychic, rock
+Description: Often found in forests, eating leaves. It has a sharp venomous stinger on its head.

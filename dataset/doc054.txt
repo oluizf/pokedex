@@ -1,6 +1,5 @@
-Pokedex number 54
-Name Psyduck
-Type water
-Weaknesses grass electric
-Description While lulling its enemies with its vacant look, this wily POKEMON will use psychokinetic powers. 
-
+Pokedex number: 54
+Name: Psyduck
+Type: water
+Weaknesses: electric, grass
+Description: While lulling its enemies with its vacant look, this wily POKEMON will use psychokinetic powers.

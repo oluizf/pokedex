@@ -1,6 +1,5 @@
-Pokedex number 56
-Name Mankey
-Type fighting
-Weaknesses flying psychic fairy
-Description Extremely quick to anger. It could be docile one moment then thrashing away the next instant. 
-
+Pokedex number: 56
+Name: Mankey
+Type: fighting
+Weaknesses: fairy, flying, psychic
+Description: Extremely quick to anger. It could be docile one moment then thrashing away the next instant.

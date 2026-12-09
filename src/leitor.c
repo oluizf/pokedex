@@ -27,8 +27,8 @@ void normalizarCaracteres(char *palavra) {
 
 int lerDocumentos(NoTrie *raiz) {
     
-    char caminho[100];
-    char palavra[200];
+    char caminho[100]; // caminho do arquivo ex: "dataset/doc001.txt"
+    char palavra[200]; // guarda cada palavra lida no arquivo
     int total = 0; //de palavras unicas lidas
     
     int i;
@@ -36,7 +36,7 @@ int lerDocumentos(NoTrie *raiz) {
         snprintf(caminho, sizeof(caminho), "dataset/doc%03d.txt", i);
         FILE *arquivo = fopen(caminho, "r");
 
-        if( arquivo == NULL) {
+        if(arquivo == NULL) {
             printf("Erro ao abrir o arquivo.\n");
             return 1;
         }

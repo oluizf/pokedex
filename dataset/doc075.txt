@@ -1,6 +1,5 @@
-Pokedex number 75
-Name Graveler
-Type rock ground
-Weaknesses fighting ground steel water grass
-Description Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction. 
-
+Pokedex number: 75
+Name: Graveler
+Type: rock, ground
+Weaknesses: fighting, grass, ground, ice, steel, water
+Description: Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.

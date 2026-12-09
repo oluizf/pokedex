@@ -1,6 +1,5 @@
-Pokedex number 1
-Name Bulbasaur
-Type grass poison
-Weaknesses flying poison bug fire ice
-Description A strange seed was planted on its back at birth. The plant sprouts and grows with this POKEMON. 
-
+Pokedex number: 1
+Name: Bulbasaur
+Type: grass, poison
+Weaknesses: bug, fire, flying, ground, ice, poison, psychic
+Description: A strange seed was planted on its back at birth. The plant sprouts and grows with this POKEMON.

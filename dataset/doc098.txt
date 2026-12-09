@@ -1,6 +1,5 @@
-Pokedex number 98
-Name Krabby
-Type water
-Weaknesses grass electric
-Description Its pincers are not only powerful weapons, they are used for balance when walking sideways. 
-
+Pokedex number: 98
+Name: Krabby
+Type: water
+Weaknesses: electric, grass
+Description: Its pincers are not only powerful weapons, they are used for balance when walking sideways.

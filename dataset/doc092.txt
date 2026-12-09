@@ -1,6 +1,5 @@
-Pokedex number 92
-Name Gastly
-Type ghost poison
-Weaknesses ghost dark
-Description Almost invisible, this gaseous POKEMON cloaks the target and puts it to sleep without notice. 
-
+Pokedex number: 92
+Name: Gastly
+Type: ghost, poison
+Weaknesses: dark, ghost, ground, psychic
+Description: Almost invisible, this gaseous POKEMON cloaks the target and puts it to sleep without notice.

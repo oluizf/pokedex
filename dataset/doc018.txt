@@ -1,6 +1,5 @@
-Pokedex number 18
-Name Pidgeot
-Type normal flying
-Weaknesses fighting
-Description When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP. 
-
+Pokedex number: 18
+Name: Pidgeot
+Type: normal, flying
+Weaknesses: electric, fighting, ice, rock
+Description: When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.

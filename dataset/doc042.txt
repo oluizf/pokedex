@@ -1,6 +1,5 @@
-Pokedex number 42
-Name Golbat
-Type poison flying
-Weaknesses ground psychic
-Description Once it strikes, it will not stop draining energy from the victim even if it gets too heavy to fly. 
-
+Pokedex number: 42
+Name: Golbat
+Type: poison, flying
+Weaknesses: electric, ice, psychic, rock
+Description: Once it strikes, it will not stop draining energy from the victim even if it gets too heavy to fly.

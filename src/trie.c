@@ -11,13 +11,14 @@ NoTrie* criarNoTrie()
     NoTrie *novoNo = (NoTrie*) malloc(sizeof(NoTrie));
 
     if (novoNo != NULL) {
-	novoNo->ehFimDePalavra = 0;
-    novoNo->docs = NULL;
+	  
+        novoNo->ehFimDePalavra = 0;
+        novoNo->docs = NULL;
 
-	for (int i = 0; i < 26; i++) {
-	    //todos os filhos de 0 a 25 (alfabeto) comecarem em NULL
-	    novoNo->filhos[i] = NULL;
-	    }
+	    for (int i = 0; i < 26; i++) {
+	        //todos os filhos de 0 a 25 (alfabeto) comecarem em NULL
+	        novoNo->filhos[i] = NULL;
+	        }
     }
 
     return novoNo;
@@ -33,14 +34,14 @@ int inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id)
 
     // percorre a palavra ate antes do \0 
     for (int i = 0; palavra[i] != '\0'; i++) {
-	int indice = palavra[i] - 'a'; //exemplo: a = 1, mas representa filho indice[0], a - a = 0, 
+	    int indice = palavra[i] - 'a'; //exemplo: a = 1, mas representa filho indice[0], a - a = 0, 
 
-	if (atual->filhos[indice] == NULL) {
-	    atual->filhos[indice] = criarNoTrie();
-	}
+	    if (atual->filhos[indice] == NULL) {
+	        atual->filhos[indice] = criarNoTrie();
+	    }
 
-	//a letra inserida representa o novo atual
-	atual = atual->filhos[indice];
+	    //a letra inserida representa o novo atual
+	    atual = atual->filhos[indice];
     }
 
     atual->docs = inserirDocumento(atual->docs, doc_id);
@@ -101,7 +102,7 @@ void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contad
     for(int i=0; i < 26; i++) {
         if(noPrefixo->filhos[i] != NULL) {
             buffer[nivel] = 'a' + i; //adiciona a letra no nivel atual, exemplo nivel 4 [0, 1, 2, 3, ... ] entra o i 
-            // [c, h, a, r,]
+                                                                                     // [c, h, a, r,]
             sugerirAutocomplete(noPrefixo->filhos[i], buffer, nivel + 1, contador);
         }
 

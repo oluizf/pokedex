@@ -1,6 +1,5 @@
-Pokedex number 94
-Name Gengar
-Type ghost poison
-Weaknesses ghost dark
-Description Under a full moon, this POKEMON likes to mimic the shadows of people and laugh at their fright. 
-
+Pokedex number: 94
+Name: Gengar
+Type: ghost, poison
+Weaknesses: dark, ghost, ground, psychic
+Description: Under a full moon, this POKEMON likes to mimic the shadows of people and laugh at their fright.

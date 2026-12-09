@@ -1,6 +1,5 @@
-Pokedex number 36
-Name Clefable
-Type fairy
-Weaknesses poison steel
-Description A timid fairy POKEMON that is rarely seen. It will run and hide the moment it senses people. 
-
+Pokedex number: 36
+Name: Clefable
+Type: fairy
+Weaknesses: poison, steel
+Description: A timid fairy POKEMON that is rarely seen. It will run and hide the moment it senses people.

@@ -1,6 +1,5 @@
-Pokedex number 4
-Name Charmander
-Type fire
-Weaknesses ground rock water
-Description Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail. 
-
+Pokedex number: 4
+Name: Charmander
+Type: fire
+Weaknesses: ground, rock, water
+Description: Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.
