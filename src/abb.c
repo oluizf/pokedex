@@ -20,7 +20,7 @@
         return novoNo; //retorna o endereco de memoria do novoNo
     }
 
-    if (doc_id == raiz->doc_id) {
+    if (doc_id == raiz->doc_id) { //a palavra aparece denovo no mesmo documento
         raiz->frequencia++;
     }
 
