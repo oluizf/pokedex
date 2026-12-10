@@ -18,8 +18,7 @@
         }
         return novoNo; //retorna o endereco de memoria do novoNo
     }
-
-    // primeiro doc_id vira a raiz
+    
     if (doc_id == raiz->doc_id) {
         raiz->frequencia++;
     }
