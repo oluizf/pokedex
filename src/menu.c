@@ -23,35 +23,35 @@ void executar_comandos(NoTrie *raiz) {
     char comando[100]; //exemplo "prefixo"
     char texto[100]; // exemplo "pika" 
 
-    while (1) { //deixa o programa em loop ate o usuario digitar "sair"
+    while (1) { 
         printf("\n> ");
-        if (scanf("%99s", comando) != 1 || strcmp(comando, "sair") == 0) { //verifica se o usuario digitou "sair" ou se houve erro na leitura
+        scanf("%99s", comando); 
+
+        if (strcmp(comando, "sair") == 0) { /
             break;
         }
 
-        //compara o comando digitado, exemplo: (prefixo == prefixo)
         if (strcmp(comando, "prefixo") == 0) { 
-            if (scanf("%99s", texto) != 1) { //le o texto digitado exemplo: pika
-                break;
-            }
-            normalizarCaracteres(texto); //normaliza o texto digitado, exemplo; pokémon -> pokemon
+            
+            scanf("%99s", texto); 
+            normalizarCaracteres(texto); 
 
             NoTrie *no = buscarPrefixo(raiz, texto);
-            if (texto[0] == '\0' || no == NULL) { //verifica o valor retornado se for NULL
-                printf("Nenhuma sugestao.\n");    // não tem sugestão para o prefixo digitado
-                continue;   //faz a raiz não ser usada evitando que retorne valores da raiz exemplo: 'a' 
+            if (texto[0] == '\0' || no == NULL) { 
+                printf("Nenhuma sugestao.\n");    
+                continue;   
             }
 
             char buffer[100];
-            strcpy(buffer, texto); //passa o texto pro buffer, exemplo: pika -> buffer = pika
-            // tipo: buffer = texto soq é um vetor ent n pode
+            strcpy(buffer, texto); //buffer = texto 
+            
             int contador = 0;
             sugerirAutocomplete(no, buffer, strlen(texto), &contador);
         } 
         
         else if (strcmp(comando, "buscar") == 0) {
             
-            if (scanf("%99s", texto) != 1) break;
+            scanf("%99s", texto);
             normalizarCaracteres(texto);
 
             NoTrie *no = buscarPrefixo(raiz, texto); 
@@ -72,7 +72,7 @@ void executar_comandos(NoTrie *raiz) {
         
         else if (strcmp(comando, "raiox") == 0) {
             
-            if (scanf("%99s", texto) != 1) break;
+            scanf("%99s", texto);
             normalizarCaracteres(texto);
 
             NoTrie *no = buscarPrefixo(raiz, texto);
@@ -94,10 +94,7 @@ void executar_comandos(NoTrie *raiz) {
         else if (strcmp(comando, "and") == 0) {
             char palavra1[100], palavra2[100];
             
-            if (scanf("%99s %99s", palavra1, palavra2) != 2) {
-                printf("Uso correto: and <palavra1> <palavra2>\n");
-                continue;
-            }
+            scanf("%99s %99s", palavra1, palavra2);
         
             normalizarCaracteres(palavra1);
             normalizarCaracteres(palavra2);
@@ -120,11 +117,7 @@ void executar_comandos(NoTrie *raiz) {
         
             char p1[100], p2[100];
             
-            if (scanf("%99s %99s", p1, p2) != 2) {
-
-                printf("Uso correto: benchmark <palavra1> <palavra2>\n");
-                continue;
-            }
+            scanf("%99s %99s", p1, p2);
             
             normalizarCaracteres(p1);
             normalizarCaracteres(p2);
