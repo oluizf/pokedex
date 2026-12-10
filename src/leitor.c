@@ -52,7 +52,7 @@ int lerDocumentos(NoTrie *raiz) {
                 //printf("%s\n", palavra);
 
                 //inserirPalavra(raiz, palavra);
-                total = total + inserirPalavra(raiz, palavra, i);            
+                total = total + inserirPalavra(raiz, palavra, i); //insere a palavra associada ao documento i            
             }
         }
 
