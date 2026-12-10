@@ -92,8 +92,8 @@ void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contad
 
     if(noPrefixo->ehFimDePalavra) {
         buffer[nivel] = '\0';
-        printf("%s \n", buffer); //a palavra inteira
-        (*contador)++; //incremento do total de palavras imprimidas
+        printf("%s \n", buffer); 
+        (*contador)++; 
 
         //para o programa se o numero de palavras imprimidas passar de 10
         if(*contador >= 10) {
