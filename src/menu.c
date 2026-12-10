@@ -27,7 +27,7 @@ void executar_comandos(NoTrie *raiz) {
         printf("\n> ");
         scanf("%99s", comando); 
 
-        if (strcmp(comando, "sair") == 0) { /
+        if (strcmp(comando, "sair") == 0) { 
             break;
         }
 
@@ -47,6 +47,8 @@ void executar_comandos(NoTrie *raiz) {
             
             int contador = 0;
             sugerirAutocomplete(no, buffer, strlen(texto), &contador);
+            //void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contador)
+
         } 
         
         else if (strcmp(comando, "buscar") == 0) {
