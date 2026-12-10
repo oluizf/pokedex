@@ -41,9 +41,13 @@ int lerDocumentos(NoTrie *raiz) {
             return 1;
         }
 
+        //enquanto houver palavras lidas o fscanf retorna 1
+        //caso ele n consiga ler mais palavras ele retorna EOF
         while (fscanf(arquivo, "%s", palavra) == 1) {
-            normalizarCaracteres(palavra);
- 
+            normalizarCaracteres(palavra);  //chamamos a funcao pra normalizar as palavras
+                                            //lidas no arquivos
+            
+            //impede de inserir palavras vazias na trie          
             if (palavra[0] != '\0') { //palavra lida
                 //printf("%s\n", palavra);
 

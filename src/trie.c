@@ -8,7 +8,8 @@
 
 NoTrie* criarNoTrie() 
 {
-    NoTrie *novoNo = (NoTrie*) malloc(sizeof(NoTrie));
+    NoTrie *novoNo; 
+    novoNo = malloc(sizeof(NoTrie));
 
     if (novoNo != NULL) {
 	  
@@ -21,10 +22,11 @@ NoTrie* criarNoTrie()
 	        }
     }
 
-    return novoNo;
+    return novoNo; //retorna o endereco do novo no
 }
 
-int inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id)
+//const char* é usado pra indicar q a funcao vai somente ler e n modificar a palavra
+int inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id)  
 {
     if (raiz == NULL) {
 	return 0;
