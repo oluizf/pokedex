@@ -35,7 +35,7 @@ int inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id)
     NoTrie* atual = raiz;
 
     // percorre a palavra ate antes do \0 
-    for (int i = 0; palavra[i] != '\0'; i++) {
+    for (int i = 0; palavra[i] != '\0'; i++) { // \0 n pode ser processado no - 'a'
 	    int indice = palavra[i] - 'a'; //exemplo: a = 1, mas representa filho indice[0], a - a = 0, 
 
 	    if (atual->filhos[indice] == NULL) {
