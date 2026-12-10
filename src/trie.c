@@ -94,21 +94,12 @@ void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contad
         buffer[nivel] = '\0'; // "char\0"
         printf("%s \n", buffer); 
         (*contador)++; 
-
-        //para o programa se o numero de palavras imprimidas passar de 10
-        if(*contador >= 10) {
-            return;
-        }
     }
 
     for(int i=0; i < 26; i++) {
         if(noPrefixo->filhos[i] != NULL) {
             buffer[nivel] = 'a' + i; //adiciona a letra no nivel atual, exemplo nivel 4 [0, 1, 2, 3, ... ] entra o i 
             sugerirAutocomplete(noPrefixo->filhos[i], buffer, nivel + 1, contador);
-        }
-
-        if(*contador >= 10) {
-            return;
         }
     }
 }
