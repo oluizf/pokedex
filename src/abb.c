@@ -32,7 +32,7 @@
         raiz->dir = inserirDocumento(raiz->dir, doc_id);
     }
 
-    return raiz;
+    return raiz;//devolve o proprio no pra chamada de cima manter a ligacao
  }
 
  NoABB* buscarDocumento(NoABB* raiz, int doc_id) {
